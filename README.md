@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1092-shortest-common-supersequence](https://github.com/Dhrub404/Leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Dhrub404/Leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [2484-count-palindromic-subsequences](https://github.com/Dhrub404/Leetcode/tree/master/2484-count-palindromic-subsequences) |
+| [3894-traffic-signal-color](https://github.com/Dhrub404/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Dhrub404/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Dhrub404/Leetcode/tree/master/0189-rotate-array) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Dhrub404/Leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3894-traffic-signal-color](https://github.com/Dhrub404/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -340,4 +342,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Dhrub404/Leetcode/tree/master/0139-word-break) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Dhrub404/Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
